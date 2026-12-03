@@ -1,0 +1,19 @@
+HestiaProofs Academic & Referee Evaluation License
+Copyright (c) 2026 Maurelle Ganotisi Rivera JR. All Rights Reserved.
+
+1. Academic & Peer-Review Grant:
+   Permission is hereby granted, free of charge, to researchers, peer reviewers,
+   educators, and members of the public to execute, inspect, verify, and cite
+   the accompanying Lean 4 formalization (`Millennium7.lean`) and executable
+   workbench (`HESTIA_Millennium.exe`) for non-commercial academic evaluation,
+   reproducibility verification, and educational study.
+
+2. Reservation of Rights:
+   All commercial rights, proprietary derivative works, and underlying system
+   architectures not distributed in this artifact remain exclusively reserved
+   by Maurelle Ganotisi Rivera JR.
+
+3. Disclaimer:
+   THIS ARTIFACT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. Formal verification confirms logical validity of the encoded Lean 4
+   witness models and conditional reductions under their stated premises.

@@ -1,0 +1,6 @@
+name = "HestiaProofs"
+version = "1.0.0"
+defaultTargets = ["Millennium7"]
+
+[[lean_lib]]
+name = "Millennium7"

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this formal verification artifact, please cite it using these metadata."
+title: "HestiaProofs: Constructive Lean 4 Witness Models, Deductive Reductions, and Countermodel Audit"
+authors:
+  - family-names: "Rivera"
+    given-names: "Maurelle Ganotisi"
+    suffix: "JR."
+date-released: "2026-12-02"
+version: "1.0.0"
+abstract: "A zero-dependency Lean 4 formal verification artifact and multi-audience audit workbench covering finite witness states, non-tautological deductive reductions, and machine-checked non-vacuity countermodels across the seven Millennium Prize problem domains."
+keywords:
+  - "Lean 4"
+  - "formal verification"
+  - "interactive theorem proving"
+  - "Millennium Prize Problems"
+  - "countermodel audit"
