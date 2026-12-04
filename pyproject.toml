@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hestiaproofs"
+version = "1.1.2"
+description = "Offline Lean 4 verification kernel and SHA-256 deterministic audit GUI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE.txt" }
+authors = [{ name = "FINITE10" }]
+
+[project.urls]
+Homepage = "https://github.com"
+
+[project.scripts]
+hestiaproofs = "hestia_app:main"
